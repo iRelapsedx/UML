@@ -23,7 +23,7 @@ UML finds the games installed on your PC, identifies what each one is built with
 | **Game discovery** | Reads the local install records of Steam, Epic Games Store, GOG, Ubisoft Connect, EA app, Battle.net, Rockstar Games Launcher, the Xbox app, Amazon Games and itch.io, as well as folders you add yourself. |
 | **Engine detection** | Identifies the engine, scripting backend, mod frameworks and anti-cheat of every game, including Unity, Unreal Engine, Godot, GameMaker, Source and many more. Each result lists the files it is based on and a confidence level. |
 | **Mod management** | Installs mods from archives, folders or single files and suggests where their files belong. Supports profiles, load order and conflict detection. Original game files are backed up and verified before they are replaced, and every change can be undone. |
-| **Finding mods** | Offers official mod-loader releases, checked against their published checksums, together with Thunderstore, mod.io and GitHub releases. Online features are off by default: turn on **Settings → Online → Allow UML to contact mod sites** to let Discover Mods search these sites. |
+| **Finding mods** | Choose a source and a game: official mod-loader releases (checked against their published checksums), Thunderstore, mod.io, Steam Workshop, Nexus Mods, GameMaps and GitHub releases. For Steam games, UML shows the Workshop items Steam installed and can browse a game's Workshop with your own Steam Web API key; each game's Nexus Mods and GameMaps page opens in your browser. Online features are off by default: turn on **Settings → Online → Allow UML to contact mod sites** to let Discover Mods search these sites. |
 | **Troubleshooting** | Reads game logs and Windows crash records and explains each problem: what happened, why, and how to fix and prevent it. Confirmed causes are kept apart from possible ones, and reports can be shared with personal details removed. |
 | **Guides and tutorials** | Modding guides describe each publisher's rules with dated sources. Step-by-step tutorials check every step automatically, and engine guides explain how each engine is modded. |
 | **Mod creation** | Mod Studio creates projects from templates, builds them, validates the result and packages it for distribution. |
@@ -32,7 +32,7 @@ UML finds the games installed on your PC, identifies what each one is built with
 | **Emulators** | Finds the emulators on your PC and installs emulator mods (Switch and 3DS game mods, texture packs, graphic packs and game patches) into each emulator's own folders, never replacing existing files. A ROM patcher applies IPS, BPS and UPS patches to a copy of your ROM. The emulator list covers 54 actively developed emulators with the games known for mods on each. UML never downloads games, BIOS files, firmware or keys. |
 | **Plugins** | Extends UML with additional detection rules, guides, install rules and more. Plugins contain data only and require your approval for each kind of change. |
 | **AI assistant** | Optional help with modding questions and crash reports, using your own Anthropic API key or a local model. You see exactly what is sent before anything leaves your PC. |
-| **Interface** | Dark and light themes, accent colours, Windows notifications and optional interface sounds. |
+| **Interface** | Game cards with each anti-cheat's original icon in its own colour, platform and engine icons, tools and apps in their own section, every game action in one gear on the game's page, spring-based motion with eight hover and four press effects to choose from, dark and light themes, accent colours, Windows notifications and optional interface sounds. |
 
 ## Screenshots
 
@@ -46,9 +46,11 @@ UML finds the games installed on your PC, identifies what each one is built with
 | ![Tutorials](screenshots/09-tutorials.png) **Tutorials** | ![Engine guides](screenshots/10-engine-guides.png) **Engine guides** |
 | ![Mod Studio](screenshots/11-mod-studio.png) **Mod Studio** | ![File Inspector](screenshots/12-file-inspector.png) **File Inspector** |
 | ![Browser games](screenshots/17-browser-games.png) **Browser games** | ![Emulators](screenshots/18-emulators.png) **Emulators** |
-| ![Emulator list](screenshots/19-emulator-list.png) **Emulator list** | ![Plugin Center](screenshots/13-plugin-center.png) **Plugin Center** |
-| ![AI assistant](screenshots/08-ai-assistant.png) **AI assistant** | ![Getting started](screenshots/14-getting-started.png) **Getting started** |
-| ![Settings](screenshots/15-settings.png) **Settings** | ![Light theme](screenshots/16-home-light-theme.png) **Light theme** |
+| ![Emulator list](screenshots/19-emulator-list.png) **Emulator list** | ![Mod sources](screenshots/20-discover-sources.png) **Mod sources** |
+| ![Game page](screenshots/21-game-page-anticheat.png) **Game page** | ![Game actions](screenshots/22-game-actions.png) **Game actions** |
+| ![Plugin Center](screenshots/13-plugin-center.png) **Plugin Center** | ![Getting started](screenshots/14-getting-started.png) **Getting started** |
+| ![AI assistant](screenshots/08-ai-assistant.png) **AI assistant** | ![Light theme](screenshots/16-home-light-theme.png) **Light theme** |
+| ![Settings](screenshots/15-settings.png) **Settings** | ![Motion settings](screenshots/23-motion-settings.png) **Motion settings** |
 
 ## Installation
 
