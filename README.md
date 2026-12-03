@@ -2,7 +2,7 @@
 
 **A safe, all-in-one mod manager and modding toolkit for PC games.**
 
-UML finds the games installed on your PC, identifies what each one is built with, and shows how it can be modded, with the evidence behind every result. It installs mods with verified backups and a complete undo, explains crashes from the games' own logs, and provides the tools to create and package your own mods.
+UML finds the games and emulators installed on your PC, along with the games in your browsers, identifies what each one is built with, and shows how it can be modded, with the evidence behind every result. It installs mods with verified backups and a complete undo, explains crashes from the games' own logs, and provides the tools to create and package your own mods. It works with a mouse and keyboard or with Xbox, PlayStation, Nintendo Switch and other game controllers.
 
 ![UML home screen](screenshots/01-home.png)
 
@@ -32,7 +32,8 @@ UML finds the games installed on your PC, identifies what each one is built with
 | **Emulators** | Finds the emulators on your PC and installs emulator mods (Switch and 3DS game mods, texture packs, graphic packs and game patches) into each emulator's own folders, never replacing existing files. A ROM patcher applies IPS, BPS and UPS patches to a copy of your ROM. The emulator list covers 54 actively developed emulators with the games known for mods on each. UML never downloads games, BIOS files, firmware or keys. |
 | **Plugins** | Extends UML with additional detection rules, guides, install rules and more. Plugins contain data only and require your approval for each kind of change. |
 | **AI assistant** | Optional help with modding questions and crash reports, using your own Anthropic API key or a local model. You see exactly what is sent before anything leaves your PC. |
-| **Interface** | Game cards with each anti-cheat's original icon in its own colour, platform and engine icons, tools and apps in their own section, every game action in one gear on the game's page, spring-based motion with eight hover and four press effects to choose from, dark and light themes, accent colours, Windows notifications and optional interface sounds. |
+| **Controllers** | Use UML with an Xbox, PlayStation, Nintendo Switch or other controller: move around, select, switch tabs, scroll, and type with an on-screen keyboard. Button pictures match your controller, every button can be reassigned on a drawing of your own controller in its real shape, and controllers Windows doesn't recognise can have their layout recorded. |
+| **Interface** | Game cards with each anti-cheat's original icon in its own colour, platform and engine icons, tools and apps in their own section, every game action in one gear on the game's page, spring-based motion with eight hover and four press effects to choose from, interface sounds from 14 built-in sound sets with a sound and volume for each kind of interaction, dark and light themes, accent colours and Windows notifications. |
 
 ## Screenshots
 
@@ -50,7 +51,7 @@ UML finds the games installed on your PC, identifies what each one is built with
 | ![Game page](screenshots/21-game-page-anticheat.png) **Game page** | ![Game actions](screenshots/22-game-actions.png) **Game actions** |
 | ![Plugin Center](screenshots/13-plugin-center.png) **Plugin Center** | ![Getting started](screenshots/14-getting-started.png) **Getting started** |
 | ![AI assistant](screenshots/08-ai-assistant.png) **AI assistant** | ![Light theme](screenshots/16-home-light-theme.png) **Light theme** |
-| ![Settings](screenshots/15-settings.png) **Settings** | ![Motion settings](screenshots/23-motion-settings.png) **Motion settings** |
+| ![Settings](screenshots/15-settings.png) **Settings** | |
 
 ## Installation
 
